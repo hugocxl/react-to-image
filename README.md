@@ -302,4 +302,4 @@ in this project you agree to abide by its terms.
 
 ---
 
-**Made with ♥ by [@hugocxl](https://hugocxl.me)**
+**Made with ♥ by [@hugocxl](https://hugocxl.com)**
